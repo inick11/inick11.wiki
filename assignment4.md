@@ -12,5 +12,5 @@
 #새로운 좌표계(newproj) 설정해서 적용시키기
 ![image](https://user-images.githubusercontent.com/112858327/193572841-58721276-4996-4538-a5bc-52484c6f8bbd.png)
 
-#지역마다 1월 평균 온도 plot 해본거
+#지역마다 평균 온도 plot 해본거
 ![image](https://user-images.githubusercontent.com/112858327/193573103-b9de7152-5ffa-4c80-9cc8-7c924ec35149.png)
